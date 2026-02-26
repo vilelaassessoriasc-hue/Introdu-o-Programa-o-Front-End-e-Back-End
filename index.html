@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marcos Vilela | Vilela ATM DEV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700;800&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░ CURSOR PERSONALIZADO ░░ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- ░░ NOISE OVERLAY ░░ -->
+  <div class="noise"></div>
+
+  <!-- ░░ NAVEGAÇÃO ░░ -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <span class="nav-bracket">[</span>
+      <span class="nav-name">Vilela ATM DEV</span>
+      <span class="nav-bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#sobre" class="nav-link"><span class="nav-num">01.</span> sobre</a></li>
+      <li><a href="#habilidades" class="nav-link"><span class="nav-num">02.</span> skills</a></li>
+      <li><a href="#projetos" class="nav-link"><span class="nav-num">03.</span> projetos</a></li>
+      <li><a href="#contato" class="nav-link"><span class="nav-num">04.</span> contato</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ░░ HERO ░░ -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+
+    <div class="hero-ascii" aria-hidden="true">
+      <pre class="ascii-art">
+██╗   ██╗██╗██╗     ███████╗██╗      █████╗
+██║   ██║██║██║     ██╔════╝██║     ██╔══██╗
+██║   ██║██║██║     █████╗  ██║     ███████║
+╚██╗ ██╔╝██║██║     ██╔══╝  ██║     ██╔══██║
+ ╚████╔╝ ██║███████╗███████╗███████╗██║  ██║
+  ╚═══╝  ╚═╝╚══════╝╚══════╝╚══════╝╚═╝  ╚═╝
+
+ █████╗ ████████╗███╗   ███╗
+██╔══██╗╚══██╔══╝████╗ ████║
+███████║   ██║   ██╔████╔██║
+██╔══██║   ██║   ██║╚██╔╝██║
+██║  ██║   ██║   ██║ ╚═╝ ██║  DEV
+╚═╝  ╚═╝   ╚═╝   ╚═╝     ╚═╝
+      </pre>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="tag-dot"></span>
+        <span>disponível para oportunidades</span>
+      </div>
+
+      <h1 class="hero-name">
+        <span class="hero-name-first">Marcos</span>
+        <span class="hero-name-last">Henrique Vilela</span>
+      </h1>
+
+      <div class="hero-role">
+        <span class="role-prefix">$ </span>
+        <span class="role-text" id="typed-text"></span>
+        <span class="role-cursor">_</span>
+      </div>
+
+      <p class="hero-description">
+        Desenvolvedor em formação apaixonado por dados, código e tecnologia.
+        Construindo soluções reais com Python, análise de dados e desenvolvimento web.
+        Cursando <strong>Carreira Tech — SCTEC / SENAI SC LAB365</strong>.
+      </p>
+
+      <div class="hero-meta">
+        <span class="meta-item">
+          <span class="meta-icon">◉</span>
+          Florianópolis, SC — Brasil
+        </span>
+        <span class="meta-item">
+          <span class="meta-icon">◉</span>
+          github.com/vilelaassessoriasc-hue
+        </span>
+      </div>
+
+      <div class="hero-cta">
+        <a href="#projetos" class="btn btn-primary">
+          <span>ver projetos</span>
+          <span class="btn-arrow">→</span>
+        </a>
+        <a href="#contato" class="btn btn-ghost">
+          <span>entrar em contato</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-card">
+        <span class="stat-num" data-target="4">0</span>
+        <span class="stat-label">projetos</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-target="2">0</span>
+        <span class="stat-label">cursos SENAI</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-target="5">0</span>
+        <span class="stat-label">tecnologias</span>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span class="scroll-text">scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ░░ SOBRE ░░ -->
+  <section class="section sobre" id="sobre">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-num">01</span>
+        <h2 class="section-title">sobre mim</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="sobre-grid">
+        <div class="sobre-text reveal">
+          <p>
+            Sou <strong>Marcos Henrique Vilela</strong>, desenvolvedor em formação com forte interesse
+            em análise de dados, inteligência artificial e desenvolvimento web. Atuo sob o alias
+            <strong class="accent">Vilela ATM DEV</strong>, com foco em construir soluções técnicas
+            bem documentadas e funcionais.
+          </p>
+          <p>
+            Atualmente faço parte do programa <strong>Carreira Tech do SCTEC</strong>, desenvolvido
+            pelo SENAI SC LAB365, onde tenho aprofundado conhecimentos em Introdução à Inteligência
+            Artificial e Programação Front-End e Back-End.
+          </p>
+          <p>
+            Acredito que boas soluções técnicas começam com código limpo, documentação clara
+            e vontade genuína de aprender. Estou sempre buscando evoluir e contribuir com
+            projetos que gerem impacto real.
+          </p>
+
+          <div class="sobre-info-grid">
+            <div class="info-item">
+              <span class="info-label">// nome</span>
+              <span class="info-value">Marcos Henrique Vilela</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">// alias</span>
+              <span class="info-value accent">Vilela ATM DEV</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">// localização</span>
+              <span class="info-value">Florianópolis, SC</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">// github</span>
+              <span class="info-value">vilelaassessoriasc-hue</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">// programa</span>
+              <span class="info-value">SCTEC / SENAI LAB365</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">// foco</span>
+              <span class="info-value">Data Science + Web Dev</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sobre-terminal reveal">
+          <div class="terminal-window">
+            <div class="terminal-bar">
+              <div class="terminal-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="terminal-title">vilela@atm-dev:~$</span>
+            </div>
+            <div class="terminal-body" id="terminal-body">
+              <div class="terminal-line">
+                <span class="t-prompt">vilela@atm-dev:~$</span>
+                <span class="t-cmd"> whoami</span>
+              </div>
+              <div class="terminal-line t-output">Marcos Henrique Vilela | Vilela ATM DEV</div>
+              <div class="terminal-line">
+                <span class="t-prompt">vilela@atm-dev:~$</span>
+                <span class="t-cmd"> cat objetivo.txt</span>
+              </div>
+              <div class="terminal-line t-output">Desenvolvedor focado em dados e web,</div>
+              <div class="terminal-line t-output">buscando oportunidades em tecnologia.</div>
+              <div class="terminal-line">
+                <span class="t-prompt">vilela@atm-dev:~$</span>
+                <span class="t-cmd"> ls projetos/</span>
+              </div>
+              <div class="terminal-line t-output t-green">
+                uber_eda/&nbsp;&nbsp; titanic_eda/&nbsp;&nbsp; portfolio/&nbsp;&nbsp; task_app/
+              </div>
+              <div class="terminal-line">
+                <span class="t-prompt">vilela@atm-dev:~$</span>
+                <span class="t-cmd"> python --version</span>
+              </div>
+              <div class="terminal-line t-output">Python 3.12.0</div>
+              <div class="terminal-line">
+                <span class="t-prompt">vilela@atm-dev:~$</span>
+                <span class="t-cursor-blink">█</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ HABILIDADES ░░ -->
+  <section class="section habilidades" id="habilidades">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-num">02</span>
+        <h2 class="section-title">habilidades</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="skills-grid">
+
+        <!-- Técnicas -->
+        <div class="skills-col reveal">
+          <h3 class="skills-col-title">
+            <span class="accent">// </span>técnicas
+          </h3>
+          <div class="skill-bars">
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">Python</span>
+                <span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="75"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">HTML5</span>
+                <span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="80"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">CSS3</span>
+                <span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="75"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-pct">60%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="60"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">pandas / numpy</span>
+                <span class="skill-pct">70%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="70"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">matplotlib / seaborn</span>
+                <span class="skill-pct">70%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="70"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">Git / GitHub</span>
+                <span class="skill-pct">65%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="65"></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Comportamentais -->
+        <div class="skills-col reveal">
+          <h3 class="skills-col-title">
+            <span class="accent">// </span>comportamentais
+          </h3>
+          <div class="soft-skills">
+            <div class="soft-card">
+              <span class="soft-icon">◈</span>
+              <div class="soft-content">
+                <strong>Aprendizado Contínuo</strong>
+                <p>Busca constante por novos conhecimentos e atualização técnica.</p>
+              </div>
+            </div>
+            <div class="soft-card">
+              <span class="soft-icon">◈</span>
+              <div class="soft-content">
+                <strong>Atenção a Detalhes</strong>
+                <p>Foco em qualidade, documentação clara e código bem estruturado.</p>
+              </div>
+            </div>
+            <div class="soft-card">
+              <span class="soft-icon">◈</span>
+              <div class="soft-content">
+                <strong>Resolução de Problemas</strong>
+                <p>Abordagem analítica e metódica para desafios técnicos.</p>
+              </div>
+            </div>
+            <div class="soft-card">
+              <span class="soft-icon">◈</span>
+              <div class="soft-content">
+                <strong>Comprometimento</strong>
+                <p>Dedicação total às entregas, prazos e qualidade dos projetos.</p>
+              </div>
+            </div>
+            <div class="soft-card">
+              <span class="soft-icon">◈</span>
+              <div class="soft-content">
+                <strong>Comunicação</strong>
+                <p>Clareza na documentação técnica e na apresentação de resultados.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ferramentas / Tags -->
+        <div class="skills-col skills-col-full reveal">
+          <h3 class="skills-col-title">
+            <span class="accent">// </span>ferramentas & tecnologias
+          </h3>
+          <div class="tags-cloud">
+            <span class="tag">Python</span>
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">pandas</span>
+            <span class="tag">numpy</span>
+            <span class="tag">matplotlib</span>
+            <span class="tag">seaborn</span>
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">Jupyter Notebook</span>
+            <span class="tag">Data Science</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Análise de Dados</span>
+            <span class="tag">Power BI</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ PROJETOS ░░ -->
+  <section class="section projetos" id="projetos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-num">03</span>
+        <h2 class="section-title">projetos</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="projetos-grid">
+
+        <!-- Projeto 1 -->
+        <article class="projeto-card reveal" data-index="01">
+          <div class="card-top">
+            <div class="card-folder">⬡</div>
+            <div class="card-links">
+              <a href="https://github.com/vilelaassessoriasc-hue" target="_blank" rel="noopener" class="card-link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <h3 class="card-title">Análise Exploratória — Uber NCR</h3>
+          <p class="card-desc">
+            AED completa sobre 150.000 corridas Uber da região NCR (Índia) em 2024. 
+            Análise de padrões temporais, cancelamentos, avaliações e correlações. 
+            Geração de 3 dashboards com 9+ gráficos. Desenvolvido para o curso de 
+            Introdução à Inteligência Artificial — SENAI LAB365.
+          </p>
+
+          <div class="card-stack">
+            <span>Python</span>
+            <span>pandas</span>
+            <span>matplotlib</span>
+            <span>seaborn</span>
+            <span>numpy</span>
+          </div>
+        </article>
+
+        <!-- Projeto 2 -->
+        <article class="projeto-card reveal" data-index="02">
+          <div class="card-top">
+            <div class="card-folder">⬡</div>
+            <div class="card-links">
+              <a href="https://github.com/vilelaassessoriasc-hue" target="_blank" rel="noopener" class="card-link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <h3 class="card-title">Análise Exploratória — Titanic</h3>
+          <p class="card-desc">
+            AED sobre 891 passageiros do Titanic, explorando sobrevivência por gênero, 
+            classe social, faixa etária e porto de embarque. Dashboard com 9 gráficos 
+            e 7 insights analíticos. Desenvolvido para o curso de Introdução ao 
+            Data Science — SENAI LAB365.
+          </p>
+
+          <div class="card-stack">
+            <span>Python</span>
+            <span>pandas</span>
+            <span>seaborn</span>
+            <span>matplotlib</span>
+            <span>numpy</span>
+          </div>
+        </article>
+
+        <!-- Projeto 3 -->
+        <article class="projeto-card reveal" data-index="03">
+          <div class="card-top">
+            <div class="card-folder">⬡</div>
+            <div class="card-links">
+              <a href="https://github.com/vilelaassessoriasc-hue" target="_blank" rel="noopener" class="card-link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <h3 class="card-title">Portfólio Pessoal — Vilela ATM DEV</h3>
+          <p class="card-desc">
+            Landing page de portfólio pessoal desenvolvida com HTML5, CSS3 e JavaScript 
+            vanilla. Tema terminal/hacker com animações de typing, scroll reveal, cursor 
+            customizado e barras de habilidades animadas. Desenvolvido para o curso de 
+            Introdução à Programação Front-End e Back-End — SENAI LAB365.
+          </p>
+          <div class="card-stack">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+          </div>
+        </article>
+
+        <!-- Projeto 4 -->
+        <article class="projeto-card reveal" data-index="04">
+          <div class="card-top">
+            <div class="card-folder">⬡</div>
+            <div class="card-links">
+              <a href="https://github.com/vilelaassessoriasc-hue" target="_blank" rel="noopener" class="card-link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <h3 class="card-title">Task Manager App</h3>
+          <p class="card-desc">
+            Aplicação web de gerenciamento de tarefas com interface minimalista. 
+            Funcionalidades de criação, edição, exclusão e filtragem de tarefas 
+            por status. Persistência de dados via LocalStorage. Interface responsiva 
+            compatível com dispositivos móveis.
+          </p>
+          <div class="card-stack">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>LocalStorage</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CONTATO ░░ -->
+  <section class="section contato" id="contato">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-num">04</span>
+        <h2 class="section-title">contato</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="contato-inner reveal">
+        <div class="contato-text">
+          <h3>vamos conversar?</h3>
+          <p>
+            Estou aberto a novas oportunidades, projetos colaborativos e conexões 
+            na área de tecnologia. Se quiser bater um papo, é só me chamar.
+          </p>
+        </div>
+
+        <div class="contato-links">
+          <a href="https://github.com/vilelaassessoriasc-hue" target="_blank" rel="noopener" class="contato-link">
+            <span class="cl-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            </span>
+            <div class="cl-info">
+              <span class="cl-label">GitHub</span>
+              <span class="cl-value">github.com/vilelaassessoriasc-hue</span>
+            </div>
+            <span class="cl-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-ascii" aria-hidden="true">[ Vilela ATM DEV ]</div>
+        <p class="footer-copy">
+          Desenvolvido por <strong>Marcos Henrique Vilela</strong> — Vilela ATM DEV<br>
+          <span class="footer-sub">github.com/vilelaassessoriasc-hue · SENAI SC LAB365 · 2026</span>
+        </p>
+        <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
